@@ -1,0 +1,7 @@
+streamlit
+chembl_webresource_client
+rdkit
+scikit-learn
+pandas
+numpy
+joblib
